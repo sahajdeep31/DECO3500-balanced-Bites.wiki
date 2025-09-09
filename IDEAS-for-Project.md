@@ -1,0 +1,17 @@
+**1. Kiosk at a Shared Kitchen**
+
+Summary: Kiosk/tablet physically at a shared kitchen (within the student accomodation) which allows for (a) Booking; (b) Participation; and (c) Recipies.
+
+_**Part 1: Booking a kitchen space**_
+* Ideally booking it not required for the whole kitchen - there is a dedicated section for it to allow for people to still come in at any time - the goal is to further social connection, but it shouldn’t deter people who don’t want to partake
+
+_**Part 2: Participants**_
+* Have preference for cooking alone 
+* Have a preference for cooking with multiple (with no people who can join)
+* Have a preference for cooking with multiple (and people can join)
+
+_**Part 3: Provide options for recipes that may be followed by the group/individual**_
+* Still obviously have the option to cook without a recipe
+* But if they decide to follow a recipe, it outlines roles to people - maybe it can give role names (e.g., ‘The Cutter’ for the person who has to cut the foods, etc.)
+* Recipes should be from a curated list of simple, nutritious, yet budget options
+
