@@ -1,3 +1,26 @@
+_**Duties for Powerpoint**_
+Slide 1: Team introduction and strengths
+* Jason Hong - team strengths (Box 6)
+* Everyone does their own individual - personal strengths
+
+Slide 2: Domain or problem space
+* Saafwaan - Identify and describe the domain you will be working in, using relevant work from the Design Implications & Opportunities (why is there an issue in the domain that we can address - in one line), and any additional interviews/observations to support and illustrate your understanding.
+* Observation (e.g., - how expensive food is when you eat out)
+
+Slide 3: Design Opportunity, Audience
+* Sahajdeep - Outline your design opportunity and any initial concepts generated to explore this, again linking to design research and the subsequent investigations (interviews/observations etc.) to support and illustrate your proposals.
+* Identify and describe your intended audience. Descriptions of your audience cannot be limited to basic demography. They should reveal important and relevant skills, values, workflows, experiences, priorities etc. that are characteristic of your users.
+
+Slide 4: Concepts & Previous Attempts.
+* Concepts - Jason
+* Previous attempts - Adrien
+
+Slide 5: Plan of work & methods.
+* Gary
+* Outline the work you will need to do and what will be produced as a result. In doing so, identify what you need to discover and describe the methods and approaches you plan to use to further investigate your domain/design opportunity/concept.
+If interview, who and why - how to further domain research
+
+
 _**Slide 1: Team Introduction - Jason**_
 
 Good morning, we are Balanced Bites and here this is our design proposal.
