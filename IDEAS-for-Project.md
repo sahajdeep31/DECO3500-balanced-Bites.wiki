@@ -15,3 +15,13 @@ _**Part 3: Provide options for recipes that may be followed by the group/individ
 * But if they decide to follow a recipe, it outlines roles to people - maybe it can give role names (e.g., ‘The Cutter’ for the person who has to cut the foods, etc.)
 * Recipes should be from a curated list of simple, nutritious, yet budget options
 
+**2. Meal Circle Cards**
+
+* how it works - A set of large, visual recipe/meal cards that are deliberately designed for group cooking.
+ 
+* What it looks like: Each card has a recipe broken into 3–4 roles (e.g., “chopper,” “stirrer,” “seasoner,” “plater”).
+
+* How it works: Students pick a card, assign roles, and follow along. The design encourages cooperation rather than one person doing all the cooking.
+
+* Eating focus: Cards also have “conversation starters” for when students sit down to eat together, making the meal a social experience.
+
