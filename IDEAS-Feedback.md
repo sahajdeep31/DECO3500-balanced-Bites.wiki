@@ -5,3 +5,13 @@ Maybe focusing a on hardware-software hybrid - e.g., frying is very bound to the
 The system should be more notification-based for cooking - don't care about the logistics.
 
 Notification on the phone if you're not within proximity of the hardware.
+
+**Using cooking utensils**
+1. Everything should communicate to each other (probably through the central app)
+1. Agree that roles should be assigned -  you're bound to certain areas
+1. However focus should be on the utensils (you're bound to certain areas)
+
+**What could be use?**
+- Integrated display?
+- 'Smart' utensils?
+- 
