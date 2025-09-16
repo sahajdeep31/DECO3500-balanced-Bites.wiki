@@ -14,4 +14,7 @@ Notification on the phone if you're not within proximity of the hardware.
 **What could be used or integrated?**
 - Integrated display?
 - 'Smart' utensils?
-- 
+
+**Cooking is not just synchrononous - it can be asyncrhonous**
+- The cooking doesn't have to be at the same time - it can be meal prep throughout the day.
+- Potential idea focused on meal prep (and later integrate cooking together): integrated display that lets the users outline tasks that needs to be done (e.g., chop tomatoes, chop lettuce, caramalise onions, etc.) and users are able to check off the tasks as done (as it says who checked it off + leave a note for the others to read) or assign the tasks. At the end the week shows who did the most work.
