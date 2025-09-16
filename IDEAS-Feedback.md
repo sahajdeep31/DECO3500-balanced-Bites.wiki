@@ -2,7 +2,7 @@ Cooking isn't just chopping and baking and whatnot, there are also additional co
 
 Maybe focusing a on hardware-software hybrid - e.g., frying is very bound to the stove and think of how fast food chains would be doing this.
 
-The system should be more notification-based for cooking - don't care about the logistics.
+The system should be more notification-based for cooking - don't care about the logistics. Cooking is uniquely social anyway - focus more on the mobile aspect.
 
 Notification on the phone if you're not within proximity of the hardware.
 
@@ -11,7 +11,7 @@ Notification on the phone if you're not within proximity of the hardware.
 1. Agree that roles should be assigned -  you're bound to certain areas
 1. However focus should be on the utensils (you're bound to certain areas)
 
-**What could be use?**
+**What could be used or integrated?**
 - Integrated display?
 - 'Smart' utensils?
 - 
