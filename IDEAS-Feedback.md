@@ -19,3 +19,4 @@ Notification on the phone if you're not within proximity of the hardware.
 - The cooking doesn't have to be at the same time - it can be meal prep throughout the day.
 - Potential idea focused on meal prep (and later integrate cooking together): integrated display that is built IN the kitchen that lets the users outline tasks that needs to be done (e.g., chop tomatoes, chop lettuce, caramalise onions, buy lettuce, etc.) and users are able to check off the tasks as done (as it says who checked it off + leave a note for the others to read) or assign the tasks. There is also a 'buy' section that you can either assign it or just make it open for anyone - input the cost it calculates the total cost at the end of the week. At the end the week shows who did the most work.
 - Maybe ask if this could be a done in a non-display manner (like a utensil)?
+- Also ask if there could be any further ways to be make it more mobile (context-dependent)
