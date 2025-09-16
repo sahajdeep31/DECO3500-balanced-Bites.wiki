@@ -25,3 +25,18 @@ _**Part 3: Provide options for recipes that may be followed by the group/individ
 
 * Eating focus: Cards also have “conversation starters” for when students sit down to eat together, making the meal a social experience.
 
+
+**AFTER TALKING TO BEN**
+
+- WE SHOULD FOCUS MORE ON STUDENTS WHO ARE SHARING A COOKING SPACE instead of student accomodation per se
+
+**Rosti feedback:**
+- Take advantage more of the physical space - creating stations within
+- Digital products will be useful but the more interesting items would be using the physical space itself - how the space can be used facilitate cooking together
+- Because of focus of the course is with the social and collaborative aspect, it may be better to less emphasise the digital (app) aspect
+
+**NEW IDEA**
+- Collaborative Cooking App
+- Provide pre-divided recipe or choose own recipe
+- Seperate the cooking aspect from more social elements
+
