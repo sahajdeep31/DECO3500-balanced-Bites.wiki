@@ -25,3 +25,11 @@ Notification on the phone if you're not within proximity of the hardware.
 ![DECO Ideas_250917_174517_1](https://github.com/user-attachments/assets/f8ace620-4b27-4c37-ab1d-1dca1e259248)
 ![DECO Ideas_250917_174517_2](https://github.com/user-attachments/assets/b3fd10fc-5da8-4d7a-9e52-a2610f13638b)
 ![DECO Ideas_250917_174517_3](https://github.com/user-attachments/assets/06b31746-033c-4429-86c8-8b5015e38864)
+
+**Pre-Technology prototype**
+1. Get roommate(s) to try it our by testing on real objects (real fridge magnets)
+
+** Technology prototype - as an app essentially**
+1. Setting timer (Vibrations/Sound) and describing task
+2. Notifies users when the magnet is back
+3. If magnet not back within timer, starts screaming/buzzing whatnot
