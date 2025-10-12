@@ -95,7 +95,7 @@ Shared task visibility among teammates | Leaderboard-style feedback increases en
 
 
 <hr>
-<p>Would you like me to extend this markdown into a <strong>formatted “Literature Review” section</strong> (e.g., ~500–700 words academic tone, ready for a report or poster)? I can polish it with citations and cohesive linking paragraphs.</p></body></html><!--EndFragment-->
+<p>
 </body>
 </html>Of course — here’s your **literature review summary in Markdown format**, written entirely in English and focused on how the four papers support your design concept (the *fruit-magnet + mobile app* hybrid system for collaborative cooking).
 Each paper includes:
@@ -170,7 +170,7 @@ Each paper includes:
 
 ##  **Summary Insight**
 
-Together, these four papers provide both **empirical and theoretical backing** for your cooking collaboration system:
+Together, these three papers provide both **empirical and theoretical backing** for your cooking collaboration system:
 
 | Design Feature                                 | Supported Concept                                                                                           | Supporting Papers              |
 | ---------------------------------------------- | ----------------------------------------------------------------------------------------------------------- | ------------------------------ |
