@@ -59,9 +59,6 @@
 <li>
 <p>This provides direct evidence that such game-like feedback loops can <strong>boost reliability and engagement</strong> among group members, even when tasks are routine or time-limited.</p>
 </li>
-</ul>
-<hr>
-</ul>
 <hr>
 <h2> <strong>Summary Insight</strong></h2>
 <p>Together, these three papers provide both <strong>empirical and theoretical backing</strong> for your cooking collaboration system:</p>
