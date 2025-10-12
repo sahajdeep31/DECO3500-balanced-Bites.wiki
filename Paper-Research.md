@@ -61,31 +61,10 @@
 </li>
 </ul>
 <hr>
-<h3><strong>D. Landers, R. N., &amp; Landers, A. K. (2014). “An Empirical Test of the Theory of Gamified Learning: The Effect of Leaderboards on Time-on-Task and Academic Performance.”</strong></h3>
-<p>🔗 <a href="https://experts.umn.edu/en/publications/an-empirical-test-of-the-theory-of-gamified-learning-the-effect-o">Read via University of Minnesota Experts</a></p>
-<p><strong>Key Excerpts</strong></p>
-<blockquote>
-<p>“Students with leaderboards interacted with their project <strong>29.61 more times, on average, than those in a control condition</strong>.”</p>
-<p>“Random assignment to leaderboards supported a causal effect. … Leaderboards can be used to improve course performance under certain circumstances.”</p>
-</blockquote>
-<p><strong>Why It Supports Our Design</strong></p>
-<ul>
-<li>
-<p>This study provides causal evidence that <strong>gamification elements (like leaderboards or visible progress)</strong> increase user engagement and interaction frequency.</p>
-</li>
-<li>
-<p>In our design, team members can <strong>see who has completed or missed their tasks</strong>, functioning similarly to a leaderboard or shared status board.</p>
-</li>
-<li>
-<p>This social visibility acts as a <strong>motivational driver</strong>, improving accountability and encouraging members to stay active within the system.</p>
-</li>
-<li>
-<p>It supports the idea that <strong>friendly comparison and social feedback</strong> can sustain participation in collaborative cooking tasks.</p>
-</li>
 </ul>
 <hr>
 <h2> <strong>Summary Insight</strong></h2>
-<p>Together, these four papers provide both <strong>empirical and theoretical backing</strong> for your cooking collaboration system:</p>
+<p>Together, these three papers provide both <strong>empirical and theoretical backing</strong> for your cooking collaboration system:</p>
 
 Design Feature | Supported Concept | Supporting Papers
 -- | -- | --
