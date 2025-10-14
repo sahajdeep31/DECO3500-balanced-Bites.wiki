@@ -1,98 +1,136 @@
-_**Duties for Powerpoint**_
-Slide 1: Team introduction and strengths
-* Jason Hong - team strengths (Box 6)
-* Everyone does their own individual - personal strengths
+# 🧭 Design Proposal Script
+>[!NOTE]
+**Purpose:** This page documents our initial design proposal presented to tutors in Week 5.\
+\
+It outlines our early domain research, design opportunity, target audience, and proposed methods. Importantly, there is key tutor feedback that guided later iterations (particularly the shift away from app-based solutions).
 
-Slide 2: Domain or problem space
-* Saafwaan - Identify and describe the domain you will be working in, using relevant work from the Design Implications & Opportunities (why is there an issue in the domain that we can address - in one line), and any additional interviews/observations to support and illustrate your understanding.
-* Observation (e.g., - how expensive food is when you eat out)
+## Presentation Overview
+1️⃣  Team Introduction & Strengths — Jason  
+2️⃣  Domain & Problem Space — Saafwaan  
+3️⃣  Design Opportunity & Audience — Sahajdeep  
+4️⃣  Concepts & Previous Attempts — Jason & Adrien  
+5️⃣  Plan of Work & Methods — Gary
 
-Slide 3: Design Opportunity, Audience
-* Sahajdeep - Outline your design opportunity and any initial concepts generated to explore this, again linking to design research and the subsequent investigations (interviews/observations etc.) to support and illustrate your proposals.
-* Identify and describe your intended audience. Descriptions of your audience cannot be limited to basic demography. They should reveal important and relevant skills, values, workflows, experiences, priorities etc. that are characteristic of your users.
+## 📽️ LINK TO PRESENTATION
+>[!NOTE]
+[PUBLIC PRESENTATION LINK](https://www.canva.com/design/DAGwg4hjudw/v_dw9V7MOkjQLnXgHiQ0gg/view?utm_content=DAGwg4hjudw&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h6fd4238cde)
 
-Slide 4: Concepts & Previous Attempts.
-* Concepts - Jason
-* Previous attempts - Adrien
+# Loose Script
+## 🧑‍🤝‍🧑 Slide 1: Team Introduction — Jason
 
-Slide 5: Plan of work & methods.
-* Gary
-* Outline the work you will need to do and what will be produced as a result. In doing so, identify what you need to discover and describe the methods and approaches you plan to use to further investigate your domain/design opportunity/concept.
-If interview, who and why - how to further domain research
+Good morning, we are Balanced Bites, and this is our design proposal.
+Each team member introduced themselves — name, degree, and presentation role.
 
+We highlighted our collective strengths:
+* A blend of technical, design, and research backgrounds.
+* Shared interest in the intersection between social technology and student wellbeing.
+* Complementary skills allowing us to explore both human-centred design and practical prototyping.
 
-_**Slide 1: Team Introduction - Jason**_
+Our combined expertise positions us to deliver a meaningful and realistic solution to the problem space we’ve identified — which Saafwaan will now introduce.
 
-Good morning, we are Balanced Bites and here this is our design proposal.
-Each member introduces themselves - Name, Degree, and what you will cover.
-Each individual team member possesses unique strengths and backgrounds, which we’ve outlined here, which we believe comes together for us to be able to provide a meaningful solution to the domain and problem space we’ve identified, which Saafwaan will share.
+## 🍽️ Slide 2: Domain & Problem Space — Saafwaan
 
-**_Slide 2: Domain and Problem Space - Saafwaan_**
+Our chosen domain is food habits and meal planning among university students.
+This domain matters because many students struggle to maintain healthy and affordable diets due to:
+* Limited time and energy
+* Financial pressure
+* Lack of cooking confidence or knowledge
 
-So now I will be talking about our domain or problem space.
-Our chosen domain is food habits and meal planning for university students. This is an important issue because many students find it difficult to maintain a healthy and affordable diet. The main reasons for this are limited time, financial pressure, and a lack of confidence or skills in cooking, all of which make regular meal planning a real challenge.
-From our observations, eating out regularly can be very expensive and quickly drains a student budget. At the same time, many students don’t feel confident preparing balanced meals on their own, so they often rely on take-away or fast food. On top of that, student life is busy and unpredictable, which makes it hard to plan meals consistently across the week.
-To support these observations, research from an Australian university found that students’ overall diet quality is generally low, and this is even worse among students experiencing food insecurity. This shows that the problem isn’t just about individual choices, but also about the environment and resources available to students.
-Altogether, this highlights a clear opportunity to design solutions that can help students eat in ways that are healthier, more affordable, and more realistic for their daily lives.
-Now my team mate Sahajdeep will talk about design opportunities and audience
+Through our early observations:
+* Eating out regularly is expensive and quickly drains a student’s budget.
+* Students often rely on takeaway or prepackaged food.
+* University schedules are busy and unpredictable, making meal planning inconsistent.
 
-**_Slide 3: Design Opportunity and Audience - Sahajdeep_**
+Supporting literature confirms this trend — an Australian study found that university students’ overall diet quality is generally low, particularly for those experiencing food insecurity.
 
-“Thank you, Saafwaan. I’ll now talk about the design opportunity and our audience.
-At the moment, many  students living in student accommodation rely heavily on takeaway food. While it’s convenient, it’s often expensive, unhealthy, and not very sustainable.
-The key challenges driving this are fairly consistent: low cooking confidence, tight budgets, and busy schedules filled with study, part-time jobs, and social commitments. These factors make it really difficult for students to prepare balanced meals on a regular basis.
-This is where we see a design opportunity. By applying social and context-aware technologies, we can make cooking more approachable and enjoyable. For example, technology can make it budget-friendly through shared shopping and meal-splitting, time-efficient with quick recipe suggestions and reminders, and socially engaging by encouraging students to cook and eat together in communal spaces. Our aim is to shift cooking from being a stressful burden into something fun, collaborative, and confidence-building.
-We’re focusing on UQ students in Brisbane student accommodations. They are generally health- and budget-conscious, but often short on time and not very confident in the kitchen. They manage classes, jobs, and social life, so convenience is essential.
-What they value most are meals that are cheap, quick, and nutritious. They also enjoy cooking or eating with friends rather than alone, and many care about cultural diversity in their food choices.
-So, our solutions are designed around these routines and priorities — making healthier eating realistic in their everyday student lives.”
+>[!IMPORTANT] 
+This highlights that the problem isn’t just about individual choices, but also about the environment and resources available to students.
 
+Hence, we saw an opportunity to design solutions that make eating healthier, more affordable, and more achievable in students’ everyday lives.
 
-_**Slide 4: Concepts and Previous Attempts - Jason and Adrien**_
-**Part 1: Previous Attempts - Adrien**
+## 🎯 Slide 3: Design Opportunity & Audience — Sahajdeep
 
-Script
-Thanks Sahajdeep,Human-Food Interaction, or HFI, looks at how our actions and environment shape the way we eat. 
-One example is the Living Cookbook, which uses multimedia to guide home cooking.
-Researchers also use mobile EMA, a tool that tracks mood and eating habits in real time.
-For instance, a study found that students in a bad mood were more likely to choose unhealthy food, like fast food or desserts.
-There have also been several tech attempts to improve eating habits:
-Calorie-tracking apps often fail because they require too much effort.
-Recipe apps ignore student realities like time and kitchen limitations.
-Prompting tools like portion control show potential but lack personalization.
-Gamified health apps help with fitness but struggle to keep users engaged with food.
-Overall, these tools often don’t fit student lifestyles, showing a need for more practical and student-centered solutions.Thank you!
+Many university students (especially those in student accommodation) rely heavily on takeaway food — convenient, but unhealthy and unsustainable.
 
-**Part 2: Concepts - Jason**
+We identified three consistent challenges:
+1. Low cooking confidence
+1. Tight budgets
+1. Busy academic and social schedules
 
-Thank you Adrien.
-Now, I would like you to focus on the key concepts we identified in research that can inform our design.
-A 2025 paper by Balkaya and Baykal, outlined five core culinary themes that shape the relationship young adults have with food:
-Culinary Heritage and Relationships is the sentiment that food traditions should be respected and maintained as a part of a person’s identity
-Technological convenience is the idea that technology should not replace, but support this culinary heritage and innovate on how food is prepared and consumed.
-Globalised nature of food reflects how the internet has made cuisine from all around the world accessible, and how social media has influenced preferences and encouraged students to value variety from other cultures.
-Uniqueness and Personalisation is the value of the ‘human touch’ in making and consuming food to make the experience more personal.
-Finally, sustainability is extremely important, and covers not just environmental impact, but also the economic costs (of preparing the food) and how it affects long-term health.
-Aside from these personal themes, our research highlighted the importance of shared spaces for promoting social interaction and community around food. A concept based on this sentiment is promotion of the use of communal kitchens and cooking pods, where multiple students can cook and share a space. Another related concept other than cooking, is encouraging food sharing among people, whether this is sharing meals or simply creating opportunities to eat together.
-The use of technology is also a powerful concept to facilitate healthier habits.
-A key application of using technology is meal planning, which provides recipes and creates plans that intelligently balances key values for students: nutrition, budget, and prep time.
-Another implementation are opt-in applications which are designed to build social food communities which allows for features such as shared shopping lists, suggesting group cooking options, otherwise fostering community connections through food.
-Next is Gary with our plan of work.
+Our design opportunity lies in using social and context-aware technologies to make cooking approachable, time-efficient, and communal. As a result, our vision for our project is to:
+* Encourage shared cooking experiences in communal kitchens.
+* Use technology to assist in meal planning, budgeting, and role coordination.
+* Transform cooking from a solitary task into a social, collaborative, and confidence-building activity.
 
-**Slide 5: Plan of work and methods - Gary**
+Our focus is on UQ students living in Brisbane student accommodations.
+They are:
+1. Health- and budget-conscious
+1. Often short on time
+1. Interested in convenience and variety
+1. Motivated by social interaction (cooking or eating with friends)
+1. Appreciative of cultural diversity in meals
 
-Thank you Jason.
-So in this part I’ll be talking about the work plan and methods we’re using for our project. As you know, our focus is on UQ students living in student accommodations—many of them aren’t very confident in cooking, but they still care about eating on a budget and staying healthy. Our goal is to create opportunities for these students to cook meals that are nutritious, affordable, and convenient, while also making the experience social through things like meal sharing or communal cooking.
-In terms of process, our first step was a literature review. We’ve already completed this in the early weeks, and it gave us a strong foundation. We explored research on student eating habits, food insecurity, and social cooking, which helped us understand existing challenges and also showed us where the gaps are.
-Now, since we are in week five, we’re moving into the next phase: discovery. This is where we’ll conduct semi-structured interviews with five to seven UQ students, especially those in different types of accommodation, to hear about their daily food routines and barriers. We’ll also look at contextual factors, such as how shared kitchens are actually used.
-Later, we’ll carry out a competitive analysis of existing platforms, like food delivery apps or dining halls, to identify what already works and what’s missing. From there, we plan to run co-design workshops and eventually prototype testing, so that students are directly involved in shaping solutions.
-By the end of this process, we expect to deliver a clear process summary, workflow maps, a detailed user analysis, and an interactive prototype that directly responds to student needs.
-That’s all from me, thanks for listening.
+Our designs therefore aim to make healthy eating realistic and socially engaging in their everyday university routines.
 
-Feedback
+## 🧠 Slide 4: Concepts & Previous Attempts — Jason & Adrien
+## Part 1: Previous Attempts — Adrien
+
+Human–Food Interaction (HFI) research explores how our behaviour and environments shape the way we eat.
+Some previous attempts include:
+
+1. Living Cookbook: a multimedia guide for home cooking.
+1. Mobile EMA: a real-time tracker of mood and eating habits — showing that stress or low mood correlates with unhealthy choices.
+1. Calorie-tracking apps: often fail due to user fatigue.
+1. Recipe apps: ignore real student constraints (time, equipment, ingredients).
+1. Gamified health tools: initially engaging but lack long-term retention.
+
+These findings revealed a gap. \
+Existing solutions are often too individualistic, too effort-intensive, or not well-suited to student lifestyles.\
+There is space for social, low-friction, and contextual design interventions.
+
+## Part 2: Concepts — Jason
+
+Building on our research, we identified five core culinary themes from Balkaya & Baykal (2025):
+1. Culinary Heritage & Relationships: respecting food traditions as part of identity.
+1. Technological Convenience: using tech to assist, not replace, human creativity in cooking.
+1. Globalisation of Food: online culture increases culinary diversity and cross-cultural exchange.
+1. Uniqueness & Personalisation: the “human touch” in food fosters meaning and creativity.
+1. Sustainability: both environmental and economic — healthy, affordable, long-term habits.
+
+### Concept Directions
+* Promote communal kitchens and cooking pods to strengthen social bonds.
+* Encourage meal sharing, not just co-cooking.
+* Use technology for intelligent meal planning — balancing nutrition, budget, and prep time.
+* Explore opt-in social food platforms for sharing recipes, group shopping, and food experiences.
+
+## 🧩 Slide 5: Plan of Work & Methods — Gary
+### Our goal:
+Create opportunities for students to cook affordable, nutritious meals and make the experience social and enjoyable.
+
+### Research & Process
+1. **Literature Review:** 
+   * Completed early in the semester to understand food insecurity, meal patterns, and social cooking behaviour.
+2. Discovery Phase (Week 5–7): 
+   * Conducting semi-structured interviews with 5–7 UQ students across different accommodations.
+   * Observing use of shared kitchens to understand real constraints.
+3. Competitive Analysis:
+   * Examining existing tools (e.g., meal apps, delivery services) to identify usability and social gaps.
+4. Co-Design & Prototyping:
+   * Running workshops to ideate collaboratively.
+   * Developing a prototype to test engagement and collaboration potential.
+
+### By the end of the process, we aim to deliver:
+1. A documented research process
+1. Workflow and user journey maps
+1. A tested interactive prototype tailored to student needs
+
+# Feedback
+>[!IMPORTANT]
+Feedback Summary (Week 5 Presentation)
+The following points were identified by tutors and became crucial turning points in our design direction:
+
 * Avoid going towards building an app
 * Reseach the currect apps in the market see the gaps and we can dive into that gap and solve
 * Rather than only focusing on comunal cooking we can also add sharing healthy ideas from individuals and can lean towards that and students can discuss together
 * Narrow down our problem statement
 * A good interviewee would be organisers of campus kitchen
-
-`https://www.canva.com/design/DAGwg4hjudw/v_dw9V7MOkjQLnXgHiQ0gg/view?utm_content=DAGwg4hjudw&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h6fd4238cde`
