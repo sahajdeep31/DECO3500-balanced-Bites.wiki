@@ -14,6 +14,42 @@ The evolution followed this progression:\
 
 ***
 
+# Less Developed Ideas - Ideas that were not further pursued for certain reasons
+## 🃏 Meal Circle Cards
+### Concept:
+A set of large, tactile meal cards designed to make cooking a group-based and social activity.
+### How it works:
+* Each card contains a recipe divided into 3–4 roles (e.g., “Chopper”, “Seasoner”, “Stirrer”, “Plater”)
+* Students pick a card, assign roles, and cook together
+* Cards include conversation starters to make eating together more interactive
+
+### Limitation(s): 
+While engaging, it was static — it didn’t fully leverage shared kitchen contexts or evolving social dynamics.
+
+## 🍳 Collaborative Cooking App
+### Concept:
+A mobile app to support group meal coordination by:
+* Suggesting recipes for shared cooking
+* Automatically dividing tasks or roles
+* Allowing users to plan sessions asynchronously
+
+### Limitation(s):
+- Overlaps with existing food and recipe apps
+- Doesn’t exploit social or physical context of real kitchens
+- Too detached from the tangible, shared experience we wanted to design for
+
+## 🍽️ Smart-Utensil and Display 
+### Concept:
+- Smart utensils or embedded kitchen displays showing shared task lists
+- Users can mark tasks (e.g., “Chop onions”, “Buy lettuce”) as complete
+- Notes and costs can be logged and tracked collectively
+- Weekly contribution summaries for shared accountability
+
+### Limitations:
+- Still does not utilise full kitchen space
+- Potential issue of implementation -  how different is this from a smart fridge for instance
+
+>[!NOTE] Served as a big way of changing how we think we should approach the concept - set the stage for the Magnet System.
 
 # 🖥️ DEVELOPED IDEA 1: Kiosk at a Shared Kitchen
 ## Basic Concept:
