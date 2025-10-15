@@ -1,0 +1,35 @@
+# 🍽️ Balanced Bites Wiki  
+> _Collaborative Cooking for Social & Mobile Computing_
+
+---
+
+## 🏠 Home
+- [Home](../wiki)
+
+---
+
+## 🧭 Project Overview
+- [Design Proposal Script](../wiki/Design-Proposal-Script)
+- [Project Ideas](../wiki/Project-Ideas)
+- [Magnet Project](../wiki/Magnet-Project)
+
+---
+
+## 📚 Research & Analysis
+- [Paper Research](../wiki/Paper-Research)
+- [Test (Potential) Competitors](../wiki/Test-(Potential)-competitors)
+
+---
+
+## 🧲 Prototype Focus
+> Final concept: **The Magnet System**  
+> A tangible, social, and context-aware approach to collaborative cooking.
+
+---
+
+## 🧩 Credits
+**Team Balanced Bites**  
+Jason Hong · Saafwaan · Sahajdeep · Adrien · Gary
+
+---
+
