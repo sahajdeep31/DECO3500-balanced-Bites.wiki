@@ -49,7 +49,8 @@ A mobile app to support group meal coordination by:
 - Still does not utilise full kitchen space
 - Potential issue of implementation -  how different is this from a smart fridge for instance
 
->[!NOTE] Served as a big way of changing how we think we should approach the concept - set the stage for the Magnet System.
+>[!NOTE] 
+Served as a big way of changing how we think we should approach the concept - set the stage for the Magnet System.
 
 # 🖥️ DEVELOPED IDEA 1: Kiosk at a Shared Kitchen
 ## Basic Concept:
