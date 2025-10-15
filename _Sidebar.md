@@ -1,5 +1,5 @@
 # 🍽️ Balanced Bites Wiki  
-> _Collaborative Cooking for Social & Mobile Computing_
+> _Collaborative Cooking for DECO3500: Social & Mobile Computing_
 
 ---
 
