@@ -1,4 +1,4 @@
-# 🧲 Magnet Project: Fruits in a Basket
+# 🧲 Magnet Project: The 'Fruit Basket'
 
 > [!NOTE]
 Purpose:
