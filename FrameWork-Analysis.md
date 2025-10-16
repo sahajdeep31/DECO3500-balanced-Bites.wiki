@@ -33,5 +33,7 @@ The cleaning task follows a rotating responsibility model, where the accountable
 
 Together these narratives describe how responsibility, visibility and escalation mechanisms are embeded in the system to maintain fairness, awareness and accountability across all share kitchen activities.
 
+<img width="902" height="493" alt="image" src="https://github.com/user-attachments/assets/1a57d831-3d06-440c-a36a-4a9ab6924544" />
+
 
 
