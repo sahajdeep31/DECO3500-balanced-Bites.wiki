@@ -21,6 +21,9 @@ visibility → accountability → help-seeking → closure. If any step has fric
 
 In practice, each shared kitchen task whether shopping, cooking, or cleaning continuously cycles through this socio-technical loop. For example, when Lee picks up the “Cooking” magnet, the system immediately updates the app so others know dinner is being prepared. If the magnet remains out beyond the set cooking window, the buzzer triggers and a group prompt appears, reminding others that assistance may be needed. When the task is done and the magnet returns to the basket, the loop closes: visibility leads to accountability, accountability encourages timely action, and action restores the shared system equilibrium. This interplay of physical feedback, digital awareness, and social norms transforms the ordinary fridge space into a living coordination interface synchronizing tangible, temporal, and social actions without requiring continuous digital engagement.
 
+<img width="875" height="613" alt="image" src="https://github.com/user-attachments/assets/2331ebbb-636b-4c83-91f0-d780eb78d895" />
+
+
 2) Accountability & Coordination Matrix (ACM)
 
 Purpose: Make roles, task states, visibility, and triggers explicit prevents “I thought someone else will do it”.
