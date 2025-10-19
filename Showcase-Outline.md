@@ -15,13 +15,13 @@ Our project, the 'Fruit Basket' serves to address these key issues for our demog
 ### How it works
 - [INSERT explanation of how it works]
 
-### How does it promote collaboration? (How is it social)
+## 3. 🫂 How does it promote collaboration? (How is it social)
 - [INSERT]
 
-### How does it exploit its context? (How is it mobile)
+## 4. 🕑 How does it exploit its context? (How is it mobile)
 = [INSERT]
 
-## 3.📍 Our Process
+## 5.📍 Our Process
 - [INSERT our process]
 1. Interview
 2. Prototype...
