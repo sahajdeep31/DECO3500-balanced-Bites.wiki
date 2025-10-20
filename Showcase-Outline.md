@@ -39,7 +39,7 @@ This design turns time management and accountability into something tangible and
 
 In our project, Fruit Basket makes full use of the shared kitchen environment where people naturally come together. We chose the fridge as the main space for interaction because it’s something everyone uses and notices every day. By using fruit-shaped magnets, our system fits smoothly into daily movement people can see tasks while cooking, grabbing food, or passing by. It’s also mobile, because any changes made on the board are reflected on our phones, so everyone stays updated even when they’re not in the kitchen. This design connects the physical and digital worlds, letting coordination happen naturally as part of everyday life.
 
-Why is the magnet mobile?
+## **Why is the magnet mobile?**
 
 1.The magnet board is placed on the fridge, a central point in the shared kitchen, where students constantly move through their day.
 
