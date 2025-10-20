@@ -80,3 +80,11 @@ In our project, Fruit Basket makes full use of the shared kitchen environment wh
 - Prototyping & iteration
 
 - Showcase preparation
+
+
+From Week 3 to 12, our team applied six methods to develop The Magnet System.
+We began with brainstorming to explore shared cooking challenges, then conducted a literature review on tangible and gamified interaction.
+After peer and tutor feedback, we shifted toward a physical design — by Week 6, the first magnet concept began to take shape.
+Through user interviews, we identified needs for visibility and fairness.
+Using prototyping and iteration, we refined both form and feedback.
+Finally, during showcase preparation, we created our poster, pitch, and demo to demonstrate how social computing can enhance collaboration in shared kitchens.
