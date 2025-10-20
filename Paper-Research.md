@@ -124,6 +124,23 @@ Each paper includes:
 
 ---
 
+### C. Höggenmüller, M., Tomitsch, M., & Hespanhol, L. (2022). “A Media Architecture Approach to Designing Shared Displays for Residential IoT Devices.”  
+🔗 [Read PDF](https://dl.acm.org/doi/10.1145/3491102.3517609)
+
+**Key Excerpts**
+
+> “Distributed and situated ambient displays in the home engaged people and raised awareness of ongoing household tasks.”
+>
+> “A four week study in shared apartments and family homes showed increased visibility of contributions and responsibilities.”
+
+**Why It Supports Our Design**
+
+- Shows that shared, always-on household displays make invisible work visible and encourage contribution. This is exactly what a fridge board with task magnets does.
+- Demonstrates that low-friction ambient cues placed in the flow of everyday movement are more effective than purely screen-based reminders. The kitchen is a high-traffic zone, so a fridge surface is a strong placement.
+- Validates the principle of physical–digital coupling. The physical artefact raises co-present awareness, while digital updates extend awareness when people are away. This mirrors our board plus phone sync.
+
+---
+
 ##  2. Gamification & Positive Reinforcement
 
 ### **C. Hosseini, C., Humlung, O., Fagerstrøm, A., & Haddara, M. (2021). “An Experimental Study on the Effects of Gamification on Task Performance.”**
