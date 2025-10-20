@@ -24,7 +24,6 @@ When a member picks up a magnet, they claim responsibility for that task, creati
 This design turns time management and accountability into something tangible and ambient. The movement of magnets and the audible feedback from the buzzer ensure that awareness and responsibility are shared physically in the space, without needing constant digital reminders.
 
 ## 3. 🫂 How does it promote collaboration? (How is it social) - Saafwaan
-### What social mean?
 ### How is the Fruit Basket social?
 * Fruit Basket turns individual chores into shared, visible group actions.
 
