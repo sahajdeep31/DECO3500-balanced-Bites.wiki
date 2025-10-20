@@ -23,7 +23,7 @@ It showcases a user-centred, social, and context-aware design process that align
 | Saafwaan | [INSERT] | [INSERT] |
 | Sahajdeep | [INSERT] | [INSERT] |
 | Adrien | [INSERT] | [INSERT] |
-| Gary | [INSERT] | [INSERT] |
+| Gary | Visual & Process Designer | Visual design, documentation, and display materials |
 
 ## 🧩 Project Overview
 >[!NOTE]
