@@ -20,7 +20,8 @@ When a member picks up a magnet, they claim responsibility for that task, creati
 This design turns time management and accountability into something tangible and ambient. The movement of magnets and the audible feedback from the buzzer ensure that awareness and responsibility are shared physically in the space, without needing constant digital reminders.
 
 ## 3. 🫂 How does it promote collaboration? (How is it social)
-- [INSERT]
+
+Fruit Basket is social because it turns individual household tasks into shared, visible, and time-bound group actions. Grounded in the Socio-Technical Interaction Loop (STIL) and Accountability & Coordination Matrix (ACM) frameworks, the system uses tangible magnets and feedback cues to make responsibility public and collective. As shown in CSCW research on shared artefacts and awareness systems (Benford et al., 2003; Crabtree et al., 2003), visibility and co-presence promote mutual awareness, negotiation, and accountability. The fridge-mounted display encourages quick social coordination others can see who’s acting, when tasks are overdue, and when to assist—reflecting how spatial proximity and temporal cues sustain everyday collaboration in shared kitchens.
 
 ## 4. 🕑 How does it exploit its context? (How is it mobile)
 = [INSERT]
