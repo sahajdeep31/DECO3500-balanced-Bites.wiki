@@ -25,6 +25,8 @@
 > Final concept: **The Magnet System**  
 > A tangible, social, and context-aware approach to collaborative cooking.
 
+- [Showcase Outline](../wiki/Showcase-Outline)
+
 ---
 
 ## 🧩 Credits
