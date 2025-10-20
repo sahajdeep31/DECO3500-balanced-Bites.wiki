@@ -22,14 +22,14 @@ Our project, the 'Fruit Basket' serves to address these key issues for our demog
 = [INSERT]
 
 ## 5.📍 Our Process
-1.Brainstorming
+- 1.Brainstorming
 
-2.Literature review
+- 2.Literature review
 
-3.Peer review
+- 3.Peer review
 
-4.User interviews
+- 4.User interviews
 
-5.Prototyping & iteration
+- 5.Prototyping & iteration
 
-6.Showcase preparation
+- 6.Showcase preparation
