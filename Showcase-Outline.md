@@ -13,7 +13,11 @@ We at BALANCED BITES sought of ways to promote and incentivise healthy and susta
 Our project, the 'Fruit Basket' serves to address these key issues for our demographic by making full use of the knowledge we gained in social and mobile computing.
 
 ### How it works
-- [INSERT explanation of how it works]
+- Physically, the Fruit Basket system takes the form of a shared fridge-mounted coordination board fitted with colorful, fruit-shaped magnets. Each magnet represents a recurring household or kitchen task such as cooking, shopping, or cleaning and is placed on specific sections of the board that indicate the task’s current status (To-Do, In Progress, or Done).
+
+When a member picks up a magnet, they claim responsibility for that task, creating an immediate, visible signal for everyone else in the shared space. Each task also carries a set time window for completion for instance, 30 minutes for cooking or a few hours for grocery shopping. If that time passes and the magnet hasn’t been returned to its base, the system triggers a buzzer alert that continues until the task is marked as completed by returning the magnet to the “basket” section.
+
+This design turns time management and accountability into something tangible and ambient. The movement of magnets and the audible feedback from the buzzer ensure that awareness and responsibility are shared physically in the space, without needing constant digital reminders.
 
 ## 3. 🫂 How does it promote collaboration? (How is it social)
 - [INSERT]
