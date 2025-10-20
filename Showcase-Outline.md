@@ -31,7 +31,7 @@ This design turns time management and accountability into something tangible and
 
 * The system supports articulation work by helping the group divide, schedule, and reassign tasks when needed. Each magnet and its time limit make responsibilities and dependencies clear.
 
-* 1. Using the Socio-Technical Interaction Loop (STIL), we link physical artefacts (magnets) with social feedback (visibility, buzzer alerts) to maintain group accountability.
+* Using the Socio-Technical Interaction Loop (STIL), we link physical artefacts (magnets) with social feedback (visibility, buzzer alerts) to maintain group accountability.
 
 * Through the Accountability & Coordination Matrix (ACM), we ensure that each task has clear ownership and escalation — turning coordination into a visible, social process.
 
