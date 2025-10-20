@@ -11,6 +11,8 @@ We at BALANCED BITES sought of ways to promote and incentivise healthy and susta
       - Disinterest in cooking
       - No confidence in cooking
 
+- Many of these issues can be solved by taking advantage of the fact many students share a cooking space with others, which leads to...
+
 ## 2. ❗ Our Solution: 'Fruit Basket' - Sahajdeep
 Our project, the 'Fruit Basket' serves to address these key issues for our demographic by making full use of the knowledge we gained in social and mobile computing.
 
