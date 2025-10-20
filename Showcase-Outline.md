@@ -26,8 +26,13 @@ This design turns time management and accountability into something tangible and
 ## 3. 🫂 How does it promote collaboration? (How is it social) - Saafwaan
 ### What social mean?
 ### How is the Fruit Basket social?
+* Fruit Basket turns individual chores into shared, visible group actions.
 
-Fruit Basket is social because it turns individual household tasks into shared, visible, and time-bound group actions. Grounded in the Socio-Technical Interaction Loop (STIL) and Accountability & Coordination Matrix (ACM) frameworks, the system uses tangible magnets and feedback cues to make responsibility public and collective. As shown in CSCW research on shared artefacts and awareness systems (Benford et al., 2003; Crabtree et al., 2003), visibility and co-presence promote mutual awareness, negotiation, and accountability. The fridge-mounted display encourages quick social coordination others can see who’s acting, when tasks are overdue, and when to assist—reflecting how spatial proximity and temporal cues sustain everyday collaboration in shared kitchens.
+* Built on the STIL and ACM frameworks, it uses magnets and feedback cues to make responsibility public and collective.
+
+* Visibility and co-presence let everyone see who’s acting and when help is needed.
+
+* Supported by CSCW research on shared artefacts (Benford et al., 2003; Crabtree et al., 2003), showing that awareness and proximity promote collaboration and accountability in shared spaces.
 
 ## 4. 🕑 How does it exploit its context? (How is it mobile) - Adrien
 ### What mobile mean?
