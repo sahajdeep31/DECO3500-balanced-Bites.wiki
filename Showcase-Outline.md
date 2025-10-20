@@ -2,7 +2,7 @@
 We at BALANCED BITES sought of ways to promote and incentivise healthy and sustainable eating habits for university students who share cooking spaces with others.
 
 ## 1. ❓ The Problem - Jason
-- Our Demographic: University students that share a cooking space with others
+- _**Our Demographic: University students that share a cooking space with others**_
 - Interviews and Research (Shi et al, 2022) showed students were not willing to cook (a more cheaper and more nutritious option than take out) as it was:
    - Practical (physical) barriers:
       - Time consuming to prep, cook, and store the food (especially if done alone) (Avram et al, 2024)
