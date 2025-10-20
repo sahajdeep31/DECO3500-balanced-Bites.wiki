@@ -24,7 +24,8 @@ This design turns time management and accountability into something tangible and
 Fruit Basket is social because it turns individual household tasks into shared, visible, and time-bound group actions. Grounded in the Socio-Technical Interaction Loop (STIL) and Accountability & Coordination Matrix (ACM) frameworks, the system uses tangible magnets and feedback cues to make responsibility public and collective. As shown in CSCW research on shared artefacts and awareness systems (Benford et al., 2003; Crabtree et al., 2003), visibility and co-presence promote mutual awareness, negotiation, and accountability. The fridge-mounted display encourages quick social coordination others can see who’s acting, when tasks are overdue, and when to assist—reflecting how spatial proximity and temporal cues sustain everyday collaboration in shared kitchens.
 
 ## 4. 🕑 How does it exploit its context? (How is it mobile)
-= [INSERT]
+
+In our project, Fruit Basket makes full use of the shared kitchen environment where people naturally come together. We chose the fridge as the main space for interaction because it’s something everyone uses and notices every day. By using fruit-shaped magnets, our system fits smoothly into daily movement people can see tasks while cooking, grabbing food, or passing by. It’s also mobile, because any changes made on the board are reflected on our phones, so everyone stays updated even when they’re not in the kitchen. This design connects the physical and digital worlds, letting coordination happen naturally as part of everyday life.
 
 ## 5.📍 Our Process
 - Brainstorming
