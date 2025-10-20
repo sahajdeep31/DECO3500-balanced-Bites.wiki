@@ -40,17 +40,17 @@ This design turns time management and accountability into something tangible and
 
 In our project, Fruit Basket makes full use of the shared kitchen environment where people naturally come together. We chose the fridge as the main space for interaction because it’s something everyone uses and notices every day. By using fruit-shaped magnets, our system fits smoothly into daily movement people can see tasks while cooking, grabbing food, or passing by. It’s also mobile, because any changes made on the board are reflected on our phones, so everyone stays updated even when they’re not in the kitchen. This design connects the physical and digital worlds, letting coordination happen naturally as part of everyday life.
 
-### ## **Why is the magnet mobile?**
+### **Why is the magnet mobile?**
 
-1.The magnet board is placed on the fridge, a central point in the shared kitchen, where students constantly move through their day.
+1. The magnet board is placed on the fridge, a central point in the shared kitchen, where students constantly move through their day.
 
-2.Tasks are visible and accessible to everyone in the space, adapting to the natural movement and routines of users.
+2. Tasks are visible and accessible to everyone in the space, adapting to the natural movement and routines of users.
 
-3.Physical movement of magnets = real-time coordination: as students come and go, they can see, claim, or complete tasks on the spot.
+3. Physical movement of magnets = real-time coordination: as students come and go, they can see, claim, or complete tasks on the spot.
 
-4.Digital sync: Any updates made physically on the board are instantly reflected on the mobile app, so everyone stays in the loop—even when away from the kitchen.
+4. Digital sync: Any updates made physically on the board are instantly reflected on the mobile app, so everyone stays in the loop—even when away from the kitchen.
 
-5.Combines ambient physical interaction with magnets and buzzer and mobile digital awareness via phone notifications, supporting coordination wherever you are.
+5. Combines ambient physical interaction with magnets and buzzer and mobile digital awareness via phone notifications, supporting coordination wherever you are.
 
 
 ## 5.📍 Our Process - Gary
