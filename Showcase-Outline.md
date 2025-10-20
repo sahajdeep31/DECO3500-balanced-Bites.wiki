@@ -2,12 +2,14 @@
 We at BALANCED BITES sought of ways to promote and incentivise healthy and sustainable eating habits for university students who share cooking spaces with others.
 
 ## 1. ❓ The Problem - Jason
-- [What was the problem with our demographic?]
-- [Identify why there were problems]
-- [Reference interviews]
-
-### What is 'healthy and sustainable eating?'
-- For the purposes of our project, we maintained onto the meaning of 'healthy' referring to a balanced and nutritious meal that would be logical ('sustainable') for a student to uphold in both how it nourishes the body and does not negatively impact their financial standing.
+- Our Demographic: University students that share a cooking space with others
+- Interviews and Research (Shi et al, 2022) showed students were not willing to cook (a more cheaper and more nutritious option than take out) as it was:
+   - Practical (physical) barriers:
+      - Time consuming to prep, cook, and store the food (especially if done alone) (Avram et al, 2024)
+      - Seemed too expensive (when buying groceries for one person)
+   - Mental barriers:
+      - Disinterest in cooking
+      - No confidence in cooking
 
 ## 2. ❗ Our Solution: 'Fruit Basket' - Sahajdeep
 Our project, the 'Fruit Basket' serves to address these key issues for our demographic by making full use of the knowledge we gained in social and mobile computing.
