@@ -25,13 +25,15 @@ This design turns time management and accountability into something tangible and
 
 ## 3. 🫂 How does it promote collaboration? (How is it social) - Saafwaan
 ### How is the Fruit Basket social?
-* Fruit Basket turns individual chores into shared, visible group actions.
+* In Fruit Basket, collaboration happens asynchronously — housemates don’t need to be present together to coordinate tasks. The fridge board keeps a persistent record of who’s doing what, so awareness continues even when others aren’t around.
 
-* Built on the STIL and ACM frameworks, it uses magnets and feedback cues to make responsibility public and collective.
+* The fruit magnets act as activity traces, showing the progress of each task through its position on the board. These traces create shared awareness without needing digital tracking.
 
-* Visibility and co-presence let everyone see who’s acting and when help is needed.
+* The system supports articulation work by helping the group divide, schedule, and reassign tasks when needed. Each magnet and its time limit make responsibilities and dependencies clear.
 
-* Supported by CSCW research on shared artefacts (Benford et al., 2003; Crabtree et al., 2003), showing that awareness and proximity promote collaboration and accountability in shared spaces.
+* 1. Using the Socio-Technical Interaction Loop (STIL), we link physical artefacts (magnets) with social feedback (visibility, buzzer alerts) to maintain group accountability.
+
+* Through the Accountability & Coordination Matrix (ACM), we ensure that each task has clear ownership and escalation — turning coordination into a visible, social process.
 
 ## 4. 🕑 How does it exploit its context? (How is it mobile) - Adrien
 ### How is the Fruit Basket mobile?
