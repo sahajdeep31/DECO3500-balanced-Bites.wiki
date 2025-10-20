@@ -23,6 +23,21 @@ When a member picks up a magnet, they claim responsibility for that task, creati
 
 This design turns time management and accountability into something tangible and ambient. The movement of magnets and the audible feedback from the buzzer ensure that awareness and responsibility are shared physically in the space, without needing constant digital reminders.
 
+
+Dot points of the prototype
+
+- Fruit-based task manager: assign tasks to fruits and track progress.
+- Main screen fruits (🍍, 🍊, 🍇) have preset priorities that control their size.
+- Admin can add three extra fruits (🍎, 🍌, 🍓) to the main screen when needed.
+- Admin fruits start normal size; size updates when you set their priority.
+- Click a fruit to assign a task (title, date, time); it shows as “OUT” while active.
+- Returning a fruit to the basket completes its task and stops its alarm.
+- Overdue tasks trigger a looping audible alarm until completed or silenced in Admin.
+- Active Tasks list supports search and priority filtering; shows status and due info.
+- Activity Log records key actions (assign, return, admin moves, silence).
+
+
+
 ## 3. 🫂 How does it promote collaboration? (How is it social) - Saafwaan
 ### How is the Fruit Basket social?
 * In Fruit Basket, collaboration happens asynchronously — housemates don’t need to be present together to coordinate tasks. The fridge board keeps a persistent record of who’s doing what, so awareness continues even when others aren’t around.
