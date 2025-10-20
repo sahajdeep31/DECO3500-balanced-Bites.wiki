@@ -1,7 +1,7 @@
 # 🎬 Outline for the Showcase
 We at BALANCED BITES sought of ways to promote and incentivise healthy and sustainable eating habits for university students who share cooking spaces with others.
 
-## 1. ❓ The Problem
+## 1. ❓ The Problem - Jason
 - [What was the problem with our demographic?]
 - [Identify why there were problems]
 - [Reference interviews]
@@ -9,7 +9,7 @@ We at BALANCED BITES sought of ways to promote and incentivise healthy and susta
 ### What is 'healthy and sustainable eating?'
 - For the purposes of our project, we maintained onto the meaning of 'healthy' referring to a balanced and nutritious meal that would be logical ('sustainable') for a student to uphold in both how it nourishes the body and does not negatively impact their financial standing.
 
-## 2. ❗ Our Solution: 'Fruit Basket'
+## 2. ❗ Our Solution: 'Fruit Basket' - Sahajdeep
 Our project, the 'Fruit Basket' serves to address these key issues for our demographic by making full use of the knowledge we gained in social and mobile computing.
 
 ### How it works
@@ -19,15 +19,15 @@ When a member picks up a magnet, they claim responsibility for that task, creati
 
 This design turns time management and accountability into something tangible and ambient. The movement of magnets and the audible feedback from the buzzer ensure that awareness and responsibility are shared physically in the space, without needing constant digital reminders.
 
-## 3. 🫂 How does it promote collaboration? (How is it social)
+## 3. 🫂 How does it promote collaboration? (How is it social) - Saafwaan
 
 Fruit Basket is social because it turns individual household tasks into shared, visible, and time-bound group actions. Grounded in the Socio-Technical Interaction Loop (STIL) and Accountability & Coordination Matrix (ACM) frameworks, the system uses tangible magnets and feedback cues to make responsibility public and collective. As shown in CSCW research on shared artefacts and awareness systems (Benford et al., 2003; Crabtree et al., 2003), visibility and co-presence promote mutual awareness, negotiation, and accountability. The fridge-mounted display encourages quick social coordination others can see who’s acting, when tasks are overdue, and when to assist—reflecting how spatial proximity and temporal cues sustain everyday collaboration in shared kitchens.
 
-## 4. 🕑 How does it exploit its context? (How is it mobile)
+## 4. 🕑 How does it exploit its context? (How is it mobile) - Adrien
 
 In our project, Fruit Basket makes full use of the shared kitchen environment where people naturally come together. We chose the fridge as the main space for interaction because it’s something everyone uses and notices every day. By using fruit-shaped magnets, our system fits smoothly into daily movement people can see tasks while cooking, grabbing food, or passing by. It’s also mobile, because any changes made on the board are reflected on our phones, so everyone stays updated even when they’re not in the kitchen. This design connects the physical and digital worlds, letting coordination happen naturally as part of everyday life.
 
-## 5.📍 Our Process
+## 5.📍 Our Process - Gary
 - Brainstorming
 
 - Literature review
