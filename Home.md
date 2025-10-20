@@ -21,7 +21,7 @@ It showcases a user-centred, social, and context-aware design process that align
 | ----- | ---- | ----- |
 | Jason | Team Lead / Concept Designer | Ideation, coordination, and concept development |
 | Saafwaan | [INSERT] | [INSERT] |
-| Sahajdeep | [INSERT] | [INSERT] |
+| Sahajdeep | Prototype developer | [Web Application design and Development] |
 | Adrien | [INSERT] | [INSERT] |
 | Gary | Visual & Process Designer | Visual design, documentation, and display materials |
 
