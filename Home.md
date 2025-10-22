@@ -13,8 +13,8 @@ It showcases a user-centred, social, and context-aware design process that align
 | 🧭 Design Proposal | Early concept presentation & script introducing domain, problem, and opportunity | [LINK](./Design-Proposal-Script) |
 | 💡 Ideas | Concept brainstorming and feedback integration (Shared Kitchen Kiosk, Meal Circle Cards) | [LINK](./Project-Ideas) |
 | 🧲 Final Project — Magnet System | Final hybrid prototype: hardware + software + social coordination | [LINK](./Magnet-Project) |
-| ⚖️ Ethical Considerations | (To be added) Assessment using the Ethics for Designers framework | [LINK](./Design-Proposal-Script) |
-| 🧩 Design Process Overview | (To be added) Visual summary of workflow, research, and evaluations | [LINK](./Design-Proposal-Script) |
+| ⚖️ Ethical Considerations | (To be added) Assessment using the Ethics for Designers framework | [LINK](./Ethical-Considerations) |
+| 🧩 Design Process Overview | (To be added) Visual summary of workflow, research, and evaluations | [LINK](./Design-Process-Overview) |
 
 ## TEAM MEMBERS
 | Member| Role | Focus |
