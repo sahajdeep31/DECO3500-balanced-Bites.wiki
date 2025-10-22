@@ -9,6 +9,7 @@
 ---
 
 ## 🧭 Project Overview
+- [Process Overview](../wiki/Design-Process-Overview)
 - [Design Proposal Script](../wiki/Design-Proposal-Script)
 - [Project Ideas](../wiki/Project-Ideas)
 - [Magnet Project](../wiki/Magnet-Project)
@@ -27,6 +28,7 @@
 > A tangible, social, and context-aware approach to collaborative cooking.
 
 - [Showcase Outline](../wiki/Showcase-Outline)
+- [Ethical Considerations](../wiki/Ethical-Considerations)
 
 ---
 
