@@ -20,7 +20,7 @@ It showcases a user-centred, social, and context-aware design process that align
 | Member| Role | Focus |
 | ----- | ---- | ----- |
 | Jason | Team Lead / Concept Designer | Ideation, coordination, and concept development |
-| Saafwaan | [INSERT] | [INSERT] |
+| Saafwaan | UX Researcher & Framework Integrator| Applied social computing frameworks to guide design decisions |
 | Sahajdeep | Prototype developer | Documentation, Web Application design and Development |
 | Adrien | [INSERT] | [INSERT] |
 | Gary | Visual & Process Designer | Visual design, documentation, and display materials |
