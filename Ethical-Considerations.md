@@ -1,37 +1,63 @@
 # ⚖️ Ethical Considerations
 
-## Privacy and Data Minimization  
-* The system stores only task name and task state with local storage by default 
-* Names are optional and user controlled 
-* A one page Data In and Data Out note explains what is kept where it lives and who can see it
+## Privacy and Data Minimization
+- Store only task name and task state with local storage
+- Names are optional default to neutral labels
+- Provide a one page Data In and Data Out note with scope and visibility
+- No personal history or duration allow short rolling cleanup
 
-## Visibility and Social Pressure  
-Visibility focuses on work rather than people with no leaderboards or badges Overdue reminders are brief and gentle with quiet hours and a single tap mute so the goal remains support not pressure
+## Visibility and Social Pressure
+- Show task states not personal performance
+- No leaderboards no badges no late marks
+- Overdue reminder is brief and gentle with quiet hours and one tap mute
+- Batch notifications to reduce interruption
 
-## Consent and Autonomy  
-Participation is voluntary and reversible at any time Users may pause during busy periods or opt out of single tasks A one step reset clears all labels and states
+## Consent and Autonomy
+- Participation is voluntary and can stop anytime with no penalty
+- Allow pause during busy periods or illness
+- Allow opting out of a single task
+- One step reset clears all states
 
-## Fairness and Inclusion  
-The design is task centric Each cycle offers a mix of task loads to match ability and schedule Easy swaps are allowed Clear Done definitions are co written and posted
+## Fairness and Inclusion
+- Task centric rather than person centric
+- Offer light medium heavy tasks to match ability and schedule
+- Enable easy task swaps
+- Co write Done definitions and post next to the board
 
-## Accessibility and Physical Safety  
-High contrast large type and tactile cues are used The board is mounted at a reachable height The casing is rounded and durable The magnet flow continues to work even if electronics fail
+## Accessibility and Physical Safety
+- High contrast large type plus tactile bumps
+- Mount at a height reachable by the shortest member
+- Rounded durable casing no small loose parts easy to clean
+- Magnet flow works even if electronics fail
 
-## Data Governance and Security  
-Local first with cloud optional and off by default No advertising and no third party sharing If sync is enabled a local only mode remains available and data retention stays short or none
+## Data Governance and Security
+- Local first cloud optional off by default
+- No ads no third party sharing
+- Local mode and offline use available
+- Clear retention and cleaning default to no history or short retention
 
-## Misuse and Failure Modes  
-Non blaming language is used Cooldown and debounce limit rapid state flips Visitor assignment is disabled by default The buzzer returns to off after power loss A paper fallback is ready
+## Misuse and Failure Modes
+- Use non blaming wording avoid labels
+- Cooldown and debounce limit rapid flips
+- Visitor assignment disabled by default
+- After power loss buzzer is off paper fallback is ready
 
-## Cultural Sensitivity and Household Norms  
-Neutral terms like To Do and Done are used Household rhythms such as a weekly shared clean are supported Multilingual label templates are available
+## Cultural Sensitivity and Household Norms
+- Use neutral terms such as To Do and Done
+- Support custom household rhythms such as weekly shared clean
+- Provide multilingual label templates
 
-## Environmental Impact and Cost  
-The system uses low power with auto sleep A modular repairable build with replaceable parts Oil resistant easy wipe surfaces Preferred use of recyclable materials
+## Environmental Impact and Cost
+- Low power with auto sleep when idle
+- Modular and repairable replace small parts
+- Oil resistant easy wipe surfaces
+- Prefer recyclable materials
 
-## Evaluation and Ongoing Oversight  
-A light review runs every two weeks using on time completion reminder counts collaboration and short perception surveys If stress or interruption rises the first action is to lower reminder intensity or extend quiet hours
-
+## Evaluation and Ongoing Oversight
+- Light review every two weeks
+- Track on time completion overdue reminders collaboration
+- Run a short perception survey support pressure visibility interruption
+- If stress or interruption rises lower reminder intensity or extend quiet hours
 
 
 
