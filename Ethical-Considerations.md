@@ -1,7 +1,9 @@
 # ⚖️ Ethical Considerations
 
 ## Privacy and Data Minimization  
-The system stores only task name and task state with local storage by default Names are optional and user controlled A one page Data In and Data Out note explains what is kept where it lives and who can see it
+* The system stores only task name and task state with local storage by default 
+* Names are optional and user controlled 
+* A one page Data In and Data Out note explains what is kept where it lives and who can see it
 
 ## Visibility and Social Pressure  
 Visibility focuses on work rather than people with no leaderboards or badges Overdue reminders are brief and gentle with quiet hours and a single tap mute so the goal remains support not pressure
