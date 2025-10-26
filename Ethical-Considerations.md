@@ -1,16 +1,37 @@
 # ⚖️ Ethical Considerations
 
-## Privacy and Data Visibility
-Our system involves shared information about who is responsible for tasks and when they’re completed. While visibility promotes accountability, we’ve been careful to avoid collecting unnecessary personal data or linking the system to identifiable user profiles. Only task states (e.g., In Progress or Done) are visible, not personal metrics or histories.
+## Privacy and Data Minimization  
+The system stores only task name and task state with local storage by default Names are optional and user controlled A one page Data In and Data Out note explains what is kept where it lives and who can see it
 
-## Social Pressure and Well-Being
-The buzzer alert is designed to encourage completion but not to shame or stress users. We discussed appropriate intensity and duration for feedback to ensure it serves as a gentle reminder rather than a form of public embarrassment. Users should feel supported, not monitored.
+## Visibility and Social Pressure  
+Visibility focuses on work rather than people with no leaderboards or badges Overdue reminders are brief and gentle with quiet hours and a single tap mute so the goal remains support not pressure
 
-## Fairness and Inclusion
-The system aims to balance workload fairly among all housemates, preventing one person from being overburdened. The design encourages shared responsibility and open negotiation rather than enforcement.
+## Consent and Autonomy  
+Participation is voluntary and reversible at any time Users may pause during busy periods or opt out of single tasks A one step reset clears all labels and states
 
-## Physical Safety and Accessibility
-Since the system uses a fridge-mounted magnets, we considered accessibility and safety ensuring magnets are large enough not to be a choking hazard and that all users can easily reach and move them.
+## Fairness and Inclusion  
+The design is task centric Each cycle offers a mix of task loads to match ability and schedule Easy swaps are allowed Clear Done definitions are co written and posted
 
-## Consent and Autonomy
-Participation in the system should always be voluntary. Users can opt out of specific tasks or can do whatever task is easier for them, they can select whichever they want.
+## Accessibility and Physical Safety  
+High contrast large type and tactile cues are used The board is mounted at a reachable height The casing is rounded and durable The magnet flow continues to work even if electronics fail
+
+## Data Governance and Security  
+Local first with cloud optional and off by default No advertising and no third party sharing If sync is enabled a local only mode remains available and data retention stays short or none
+
+## Misuse and Failure Modes  
+Non blaming language is used Cooldown and debounce limit rapid state flips Visitor assignment is disabled by default The buzzer returns to off after power loss A paper fallback is ready
+
+## Cultural Sensitivity and Household Norms  
+Neutral terms like To Do and Done are used Household rhythms such as a weekly shared clean are supported Multilingual label templates are available
+
+## Environmental Impact and Cost  
+The system uses low power with auto sleep A modular repairable build with replaceable parts Oil resistant easy wipe surfaces Preferred use of recyclable materials
+
+## Evaluation and Ongoing Oversight  
+A light review runs every two weeks using on time completion reminder counts collaboration and short perception surveys If stress or interruption rises the first action is to lower reminder intensity or extend quiet hours
+
+
+
+
+
+
