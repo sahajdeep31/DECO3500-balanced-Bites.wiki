@@ -1,6 +1,6 @@
 1. Anticipating Impact
 
-We designed Fruit Basket to improve shared-living coordination without introducing stress or surveillance. The system’s buzzer and visibility features were carefully balanced to promote accountability while avoiding public shaming or pressure. We also considered long-term use ensuring the design supports positive household relationships rather than dependency or conflict.
+We designed Fruit Basket to improve shared-living coordination without introducing stress or     surveillance. The system’s buzzer and visibility features were carefully balanced to promote accountability while avoiding public shaming or pressure. We also considered long-term use ensuring the design supports positive household relationships rather than dependency or conflict.
 
 2. Respecting Privacy and Autonomy
 
