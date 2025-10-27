@@ -1,65 +1,23 @@
-# ⚖️ Ethical Considerations
+1. Anticipating Impact
 
-## Privacy and Data Minimization
-- Store only task name and task state with local storage
-- Names are optional default to neutral labels
-- Provide a one page Data In and Data Out note with scope and visibility
-- No personal history or duration allow short rolling cleanup
+We designed Fruit Basket to improve shared-living coordination without introducing stress or surveillance. The system’s buzzer and visibility features were carefully balanced to promote accountability while avoiding public shaming or pressure. We also considered long-term use ensuring the design supports positive household relationships rather than dependency or conflict.
 
-## Visibility and Social Pressure
-- Show task states not personal performance
-- No leaderboards no badges no late marks
-- Overdue reminder is brief and gentle with quiet hours and one tap mute
-- Batch notifications to reduce interruption
+2. Respecting Privacy and Autonomy
 
-## Consent and Autonomy
-- Participation is voluntary and can stop anytime with no penalty
-- Allow pause during busy periods or illness
-- Allow opting out of a single task
-- One step reset clears all states
+Only task names and states are stored locally, with no personal identifiers, rankings, or historical tracking. Participation is voluntary, and users can pause or opt out at any time. This supports autonomy and consent, ensuring users remain in control of how they engage with the system.
 
-## Fairness and Inclusion
-- Task centric rather than person centric
-- Offer light medium heavy tasks to match ability and schedule
-- Enable easy task swaps
-- Co write Done definitions and post next to the board
+3. Designing for Fairness and Inclusion
 
-## Accessibility and Physical Safety
-- High contrast large type plus tactile bumps
-- Mount at a height reachable by the shortest member
-- Rounded durable casing no small loose parts easy to clean
-- Magnet flow works even if electronics fail
+We focused on task equity rather than individual performance everyone can contribute based on ability and schedule. The board encourages collaboration, not competition, allowing flexible swaps and shared responsibility. Definitions of “done” are co-written by all housemates to maintain fairness.
 
-## Data Governance and Security
-- Local first cloud optional off by default
-- No ads no third party sharing
-- Local mode and offline use available
-- Clear retention and cleaning default to no history or short retention
+4. Engaging Stakeholders
 
-## Misuse and Failure Modes
-- Use non blaming wording avoid labels
-- Cooldown and debounce limit rapid flips
-- Visitor assignment disabled by default
-- After power loss buzzer is off paper fallback is ready
+Throughout the design, we used peer feedback and small-group testing to understand how different users perceive reminders, fairness, and visibility. Insights from these sessions shaped the intensity of the buzzer, the phrasing of task labels, and the balance between visibility and privacy.
 
-## Cultural Sensitivity and Household Norms
-- Use neutral terms such as To Do and Done
-- Support custom household rhythms such as weekly shared clean
-- Provide multilingual label templates
+5. Ensuring Accessibility and Safety
 
-## Environmental Impact and Cost
-- Low power with auto sleep when idle
-- Modular and repairable replace small parts
-- Oil resistant easy wipe surfaces
-- Prefer recyclable materials
+The physical design prioritises accessibility and safety large high-contrast magnets, rounded edges, and easy reach for all users. The system functions even without the digital layer, ensuring inclusivity for users with limited technical access.
 
-## Evaluation and Ongoing Oversight
-- Light review every two weeks
-- Track on time completion overdue reminders collaboration
-- Run a short perception survey support pressure visibility interruption
-- If stress or interruption rises lower reminder intensity or extend quiet hours
+6. Designing for Sustainability
 
-
-
-
-
+Fruit Basket is low-power and modular, using repairable, recyclable materials to reduce waste. The design encourages long-term use through simple, durable materials and energy-efficient operation.
